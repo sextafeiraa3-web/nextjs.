@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-30",
+  "topic": "Pedir para a IA calcular quanto você paga a mais no parcelado e se vale pagar à vista",
+  "keyword": "PARCELAIA",
+  "posts": [
+    {
+      "slot": "09:00",
+      "topic": "5 prompts para planejar as metas de 2027 com IA",
+      "keyword": "METASIA",
+      "metricoolId": 446340039,
+      "networks": {
+        "instagram": "SCHEDULED",
+        "tiktok": "SCHEDULED"
+      },
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11."
+    },
+    {
+      "slot": "12:30",
+      "topic": "Pedir para a IA montar as regras e a mensagem do amigo secreto, com ideias de presente dentro do valor",
+      "keyword": "SECRETOIA",
+      "metricoolId": 446339746,
+      "networks": {
+        "instagram": "SCHEDULED",
+        "facebook": "SCHEDULED",
+        "tiktok": "SCHEDULED",
+        "youtube": "SCHEDULED"
+      },
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11."
+    },
+    {
+      "slot": "17:00",
+      "topic": "Pedir para a IA organizar o que contar e as perguntas para fazer numa consulta médica",
+      "keyword": "CONSULTAIA",
+      "metricoolId": 446339821,
+      "networks": {
+        "instagram": "SCHEDULED",
+        "facebook": "SCHEDULED",
+        "tiktok": "SCHEDULED",
+        "youtube": "SCHEDULED"
+      },
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11."
+    },
+    {
+      "slot": "19:00",
+      "topic": "Pedir para a IA calcular quanto você paga a mais no parcelado e se vale pagar à vista",
+      "keyword": "PARCELAIA",
+      "metricoolId": 446339891,
+      "networks": {
+        "instagram": "SCHEDULED",
+        "facebook": "SCHEDULED",
+        "tiktok": "SCHEDULED",
+        "youtube": "SCHEDULED"
+      },
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11."
+    }
+  ]
+}

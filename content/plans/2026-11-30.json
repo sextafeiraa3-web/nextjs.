@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-30",
+  "videos": [
+    {
+      "slot": "12:30",
+      "pillar": "dica",
+      "topic": "Pedir para a IA montar as regras e a mensagem do amigo secreto, com ideias de presente dentro do valor",
+      "hook": "Vai ter amigo secreto? A IA organiza tudo",
+      "scenes": [
+        {
+          "kind": "statement",
+          "title": "Amigo secreto?",
+          "body": "diga o valor, a data e quantas pessoas."
+        },
+        {
+          "kind": "list",
+          "title": "A IA monta",
+          "items": [
+            "As regras",
+            "A mensagem do grupo",
+            "Presentes no valor"
+          ]
+        },
+        {
+          "kind": "statement",
+          "title": "Dica:",
+          "body": "o sorteio, faça num app de sorteio."
+        }
+      ],
+      "narration": "Vai ter amigo secreto? Diga para o ChatGPT, o Claude ou o Gemini o valor, a data e quantas pessoas. A IA monta as regras, escreve a mensagem para o grupo e sugere presentes dentro do valor. O sorteio, faça num app de sorteio. Comente SECRETOIA que eu te mando o prompt.",
+      "keyword": "SECRETOIA",
+      "ctaQuestion": "Manda para quem organiza o amigo secreto",
+      "caption": "Vai ter amigo secreto? A IA organiza tudo. 🎁\n\nPeça para o ChatGPT, o Claude ou o Gemini: \"monte as regras do amigo secreto da [família/firma]: valor de R$ [valor], data [data], [número] pessoas. Escreva a mensagem para o grupo e sugira 5 presentes até esse valor para quem gosta de [gosto].\"\n\nO sorteio em si faça num app ou site de sorteio, que manda o nome de cada um em segredo. Os preços que a IA sugere são estimativas: confira na loja.\n\nManda para quem organiza o amigo secreto 👇\nComente SECRETOIA que eu te mando o prompt pronto no direct.\n\nLino IA - Sua ideia. Nosso próximo projeto.\n@linoia.br\n\n#LinoIA #InteligenciaArtificial #ChatGPT #DicasDeIA #Natal",
+      "tiktokTitle": "Vai ter amigo secreto? A IA monta regras, mensagem e presentes",
+      "youtubeTitle": "A IA organiza o amigo secreto inteiro #shorts",
+      "sources": [],
+      "firstComment": "Prompt: \"Monte as regras do amigo secreto da [família/firma]: valor de R$ [valor], data [data], [número] pessoas. Escreva a mensagem para o grupo e sugira 5 presentes até esse valor para quem gosta de [gosto].\""
+    },
+    {
+      "slot": "17:00",
+      "pillar": "dica",
+      "topic": "Pedir para a IA organizar o que contar e as perguntas para fazer numa consulta médica",
+      "hook": "Esquece o que perguntar na consulta médica?",
+      "scenes": [
+        {
+          "kind": "statement",
+          "title": "Consulta marcada?",
+          "body": "conte para a IA o sintoma e desde quando."
+        },
+        {
+          "kind": "steps",
+          "title": "A IA organiza",
+          "steps": [
+            "O que contar ao médico",
+            "As perguntas para fazer",
+            "Uma lista para levar"
+          ]
+        },
+        {
+          "kind": "statement",
+          "title": "Atenção:",
+          "body": "a IA não dá diagnóstico. Quem decide é o médico."
+        }
+      ],
+      "narration": "Esquece o que perguntar na consulta médica? Conte para o ChatGPT, o Claude ou o Gemini o sintoma e desde quando ele começou. A IA organiza o que contar e as perguntas para fazer. Ela não dá diagnóstico: quem decide é o médico. Comente CONSULTAIA que eu te mando o prompt.",
+      "keyword": "CONSULTAIA",
+      "ctaQuestion": "Manda para quem tem consulta marcada",
+      "caption": "Esquece o que perguntar na consulta médica? 🩺\n\nAntes de ir, peça para o ChatGPT, o Claude ou o Gemini: \"tenho consulta com [especialidade] por causa de [sintoma, desde quando]. Organize o que eu devo contar ao médico e liste 8 perguntas para eu fazer na consulta. Não dê diagnóstico.\"\n\nLeve a lista no celular, junto com os remédios que você toma e exames antigos. A IA não substitui o médico: ela só ajuda você a não esquecer nada. Não cole nome completo nem documentos.\n\nManda para quem tem consulta marcada 👇\nComente CONSULTAIA que eu te mando o prompt pronto no direct.\n\nLino IA - Sua ideia. Nosso próximo projeto.\n@linoia.br\n\n#LinoIA #InteligenciaArtificial #ChatGPT #DicasDeIA #Saude",
+      "tiktokTitle": "Esquece o que perguntar na consulta? A IA monta a lista",
+      "youtubeTitle": "A IA prepara as perguntas da sua consulta médica #shorts",
+      "sources": [],
+      "firstComment": "Prompt: \"Tenho consulta com [especialidade] por causa de [sintoma, desde quando]. Organize o que eu devo contar ao médico e liste 8 perguntas para eu fazer na consulta. Não dê diagnóstico.\""
+    },
+    {
+      "slot": "19:00",
+      "pillar": "dica",
+      "topic": "Pedir para a IA calcular quanto você paga a mais no parcelado e se vale pagar à vista",
+      "hook": "Parcelado sem juros é mesmo sem juros?",
+      "scenes": [
+        {
+          "kind": "statement",
+          "title": "Na dúvida?",
+          "body": "passe o preço à vista e o parcelado."
+        },
+        {
+          "kind": "list",
+          "title": "A IA calcula",
+          "items": [
+            "Quanto você paga a mais",
+            "A taxa de juros por mês",
+            "Se vale parcelar"
+          ]
+        },
+        {
+          "kind": "statement",
+          "title": "Dica:",
+          "body": "confira a conta na calculadora."
+        }
+      ],
+      "narration": "Parcelado sem juros é mesmo sem juros? Passe para o ChatGPT, o Claude ou o Gemini o preço à vista e o valor das parcelas. A IA calcula quanto você paga a mais, a taxa de juros por mês e se vale parcelar. Confira a conta na calculadora. Comente PARCELAIA que eu te mando o prompt.",
+      "keyword": "PARCELAIA",
+      "ctaQuestion": "Manda para quem vai fazer as compras de Natal",
+      "caption": "Parcelado sem juros é mesmo sem juros? 💳\n\nMuitas lojas dão desconto à vista, e aí o \"sem juros\" tem juros escondido. Peça para o ChatGPT, o Claude ou o Gemini: \"produto de R$ [preço à vista] ou [número]x de R$ [parcela]. Quanto pago a mais no parcelado e qual a taxa de juros por mês? Vale mais a pena pagar à vista ou parcelar? Mostre a conta.\"\n\nIA erra conta às vezes: confira o resultado na calculadora do celular. E parcela só cabe se couber no orçamento de todos os meses.\n\nManda para quem vai fazer as compras de Natal 👇\nComente PARCELAIA que eu te mando o prompt pronto no direct.\n\nLino IA - Sua ideia. Nosso próximo projeto.\n@linoia.br\n\n#LinoIA #InteligenciaArtificial #ChatGPT #DicasDeIA #Dinheiro",
+      "tiktokTitle": "Parcelado sem juros é mesmo sem juros? A IA faz a conta",
+      "youtubeTitle": "A IA mostra se vale pagar à vista ou parcelar #shorts",
+      "sources": [],
+      "firstComment": "Prompt: \"Produto de R$ [preço à vista] ou [número]x de R$ [parcela]. Quanto pago a mais no parcelado e qual a taxa de juros por mês? Vale mais a pena pagar à vista ou parcelar? Mostre a conta.\""
+    }
+  ],
+  "carousel": {
+    "slot": "09:00",
+    "pillar": "dica",
+    "topic": "5 prompts para planejar as metas de 2027 com IA",
+    "slides": [
+      {
+        "title": "5 prompts para planejar 2027",
+        "body": "Troque o que está entre colchetes e use no ChatGPT, no Claude ou no Gemini."
+      },
+      {
+        "title": "1. Balanço",
+        "body": "\"Me faça 5 perguntas para eu revisar como foi o meu 2026 antes de escolher metas.\""
+      },
+      {
+        "title": "2. Poucas metas",
+        "body": "\"Quero [desejos]. Me ajude a escolher só 3 metas realistas para 2027.\""
+      },
+      {
+        "title": "3. Passo a passo",
+        "body": "\"Quebre a meta [meta] em passos pequenos por mês, de janeiro a dezembro.\""
+      },
+      {
+        "title": "4. Dinheiro",
+        "body": "\"Quero juntar R$ [valor] até [mês]. Quanto guardar por mês ganhando R$ [renda]?\""
+      },
+      {
+        "title": "5. Não desistir",
+        "body": "\"Monte um check-in de 5 minutos por semana para eu acompanhar as metas.\""
+      }
+    ],
+    "keyword": "METASIA",
+    "caption": "5 prompts para planejar as metas de 2027. 🎯\n\nTroque o que está entre colchetes e use no ChatGPT, no Claude ou no Gemini. Melhor 3 metas que você cumpre do que 10 que você abandona em fevereiro.\n\nManda para quem já está pensando em 2027 👇\nSalve e comente METASIA que eu te mando os 5 prontos para copiar no direct.\n\nLino IA - Sua ideia. Nosso próximo projeto.\n@linoia.br\n\n#LinoIA #InteligenciaArtificial #ChatGPT #Metas #DicasDeIA",
+    "tiktokTitle": "5 prompts para planejar as metas de 2027 com IA",
+    "sources": [],
+    "firstComment": "Os 5 prompts estão nas imagens. Salve e manda para quem já está pensando em 2027!"
+  }
+}

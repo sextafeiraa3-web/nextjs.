@@ -1832,6 +1832,58 @@ export const automations: Automation[] = [
       ].join("\n") + signature,
     publicReply: "Te mandei o prompt no direct! ✂️",
   },
+  {
+    keyword: "METASIA",
+    message:
+      [
+        "Aqui estão os 5 prompts para planejar 2027 🎯",
+        "",
+        "1. Balanço: \"Me faça 5 perguntas para eu revisar como foi o meu 2026 antes de escolher metas.\"",
+        "2. Poucas metas: \"Quero [desejos]. Me ajude a escolher só 3 metas realistas para 2027.\"",
+        "3. Passo a passo: \"Quebre a meta [meta] em passos pequenos por mês, de janeiro a dezembro.\"",
+        "4. Dinheiro: \"Quero juntar R$ [valor] até [mês]. Quanto guardar por mês ganhando R$ [renda]?\"",
+        "5. Não desistir: \"Monte um check-in de 5 minutos por semana para eu acompanhar as metas.\"",
+        "",
+        "Melhor 3 metas cumpridas do que 10 abandonadas.",
+      ].join("\n") + signature,
+    publicReply: "Te mandei no direct! 📩",
+  },
+  {
+    keyword: "SECRETOIA",
+    message:
+      [
+        "Aqui está o prompt pronto para copiar 👇",
+        "",
+        "\"Monte as regras do amigo secreto da [família/firma]: valor de R$ [valor], data [data], [número] pessoas. Escreva a mensagem para o grupo e sugira 5 presentes até esse valor para quem gosta de [gosto].\"",
+        "",
+        "O sorteio, faça num app de sorteio. Preços da IA são estimativas.",
+      ].join("\n") + signature,
+    publicReply: "Te mandei no direct! 📩",
+  },
+  {
+    keyword: "CONSULTAIA",
+    message:
+      [
+        "Aqui está o prompt pronto para copiar 👇",
+        "",
+        "\"Tenho consulta com [especialidade] por causa de [sintoma, desde quando]. Organize o que eu devo contar ao médico e liste 8 perguntas para eu fazer na consulta. Não dê diagnóstico.\"",
+        "",
+        "A IA não dá diagnóstico: quem decide é o médico. Não cole nome completo nem documentos.",
+      ].join("\n") + signature,
+    publicReply: "Te mandei no direct! 📩",
+  },
+  {
+    keyword: "PARCELAIA",
+    message:
+      [
+        "Aqui está o prompt pronto para copiar 👇",
+        "",
+        "\"Produto de R$ [preço à vista] ou [número]x de R$ [parcela]. Quanto pago a mais no parcelado e qual a taxa de juros por mês? Vale mais a pena pagar à vista ou parcelar? Mostre a conta.\"",
+        "",
+        "Confira a conta na calculadora do celular.",
+      ].join("\n") + signature,
+    publicReply: "Te mandei no direct! 📩",
+  },
 ];
 
 const normalize = (text: string) =>
