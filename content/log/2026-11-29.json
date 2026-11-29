@@ -33,27 +33,28 @@
       "slot": "17:00",
       "topic": "Pedir para a IA uma pausa de 5 minutos com alongamentos para quem trabalha sentado",
       "keyword": "ALONGAIA",
-      "metricoolId": 445156499,
+      "metricoolId": 446555896,
       "networks": {
-        "instagram": "SCHEDULED",
-        "facebook": "SCHEDULED",
-        "tiktok": "SCHEDULED",
-        "youtube": "SCHEDULED"
+        "instagram": "FIXED",
+        "facebook": "DRAFT",
+        "tiktok": "DRAFT",
+        "youtube": "DRAFT"
       },
-      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11."
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11. Em 29/11 13:15 o post virou rascunho no Metricool (novo id); FB/TikTok/YT não publicam como rascunho.",
+      "instagramMediaId": "18088172936534774"
     },
     {
       "slot": "19:00",
       "topic": "Pedir para a IA o passo a passo e a mensagem para cancelar uma assinatura difícil de cancelar",
       "keyword": "CANCELAIA",
-      "metricoolId": 445156542,
+      "metricoolId": 446556718,
       "networks": {
         "instagram": "SCHEDULED",
         "facebook": "SCHEDULED",
         "tiktok": "SCHEDULED",
         "youtube": "SCHEDULED"
       },
-      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11."
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11. Em 29/11 13:15 o post virou rascunho no Metricool (novo id); FB/TikTok/YT não publicam como rascunho."
     }
   ]
 }
