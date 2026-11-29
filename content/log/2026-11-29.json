@@ -49,12 +49,13 @@
       "keyword": "CANCELAIA",
       "metricoolId": 446556718,
       "networks": {
-        "instagram": "SCHEDULED",
-        "facebook": "SCHEDULED",
-        "tiktok": "SCHEDULED",
-        "youtube": "SCHEDULED"
+        "instagram": "FIXED",
+        "facebook": "DRAFT",
+        "tiktok": "DRAFT",
+        "youtube": "DRAFT"
       },
-      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11. Em 29/11 13:15 o post virou rascunho no Metricool (novo id); FB/TikTok/YT não publicam como rascunho."
+      "note": "Instagram via Windsor (send_later); Metricool com limite da conta atingido desde 05/11. Em 29/11 13:15 o post virou rascunho no Metricool (novo id); FB/TikTok/YT não publicam como rascunho.",
+      "instagramMediaId": "17954263779346884"
     }
   ]
 }
